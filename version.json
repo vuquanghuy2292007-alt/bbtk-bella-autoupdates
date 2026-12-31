@@ -1,7 +1,7 @@
 {
-  "version": "1.1.6",
+  "version": "1.1.7",
   "date": "2026-12-31",
-  "notes": "Tự nhận nút Đã đăng nhập & Đăng Nhập bằng OCR (không còn kẹt khi game đổi hình nền Kỷ Niệm 2 Năm)",
+  "notes": "Sửa lỗi nut_dong_2 bấm nhầm đám mây ở màn hình đăng nhập Kỷ Niệm 2 Năm",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
