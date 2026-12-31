@@ -1,7 +1,7 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "date": "2026-12-31",
-  "notes": "Tinh chỉnh nhận diện bánh trên tay cho Bước Bước Cao Thăng",
+  "notes": "Tự nhận nút Đã đăng nhập & Đăng Nhập bằng OCR (không còn kẹt khi game đổi hình nền Kỷ Niệm 2 Năm)",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
