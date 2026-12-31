@@ -1,7 +1,7 @@
 {
-  "version": "1.1.9",
+  "version": "1.1.10",
   "date": "2026-12-31",
-  "notes": "Cắt lại dấu X trắng chuẩn 720x1280 + tự đóng mọi bảng sự kiện có chữ 'Hôm nay không nhắc nữa'",
+  "notes": "Tự phát hiện màn hình chính bị che tối bởi bất kỳ bảng sự kiện mới nào và tự tắt sạch 100%",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
