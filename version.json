@@ -1,7 +1,7 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "date": "2026-12-31",
-  "notes": "Thêm AI tự chơi sự kiện Bước Bước Cao Thăng (Suika 11 cấp bánh + tự nhận Thành Tựu)",
+  "notes": "Tinh chỉnh nhận diện bánh trên tay cho Bước Bước Cao Thăng",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
