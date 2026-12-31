@@ -1,7 +1,7 @@
 {
-  "version": "1.1.2",
-  "date": "2026-12-30",
-  "notes": "Đổi tên tool thành bbtk-bella",
+  "version": "1.1.3",
+  "date": "2026-12-31",
+  "notes": "Sửa lỗi kẹt ở khung Vision Invest Log In khi đăng nhập",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
