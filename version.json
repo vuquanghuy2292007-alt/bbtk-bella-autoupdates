@@ -1,7 +1,7 @@
 {
-  "version": "1.1.7",
+  "version": "1.1.8",
   "date": "2026-12-31",
-  "notes": "Sửa lỗi nut_dong_2 bấm nhầm đám mây ở màn hình đăng nhập Kỷ Niệm 2 Năm",
+  "notes": "Sửa lỗi nhận nhầm nút ngón cái vàng ở màn hình chính là Ban Phúc + thêm ảnh icon Bước Bước Cao Thăng",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
