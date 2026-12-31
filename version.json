@@ -1,7 +1,7 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "date": "2026-12-31",
-  "notes": "Sửa lỗi nhận nhầm nút ngón cái vàng ở màn hình chính là Ban Phúc + thêm ảnh icon Bước Bước Cao Thăng",
+  "notes": "Cắt lại dấu X trắng chuẩn 720x1280 + tự đóng mọi bảng sự kiện có chữ 'Hôm nay không nhắc nữa'",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
