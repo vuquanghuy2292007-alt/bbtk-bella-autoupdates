@@ -1,7 +1,7 @@
 {
-  "version": "1.1.18",
+  "version": "1.1.19",
   "date": "2027-01-01",
-  "notes": "Sửa lỗi cache OCR giữ nhầm kết quả ảnh cũ khi màn hình đổi sang trang đăng nhập",
+  "notes": "Xoá lệnh bấm mù mở nhầm Tình báo tập kết ở Man Tộc + nâng ngưỡng nút Thích 0.83 & ưu tiên đóng dấu X đỏ",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
