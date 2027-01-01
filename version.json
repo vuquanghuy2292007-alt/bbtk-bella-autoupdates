@@ -1,7 +1,7 @@
 {
-  "version": "1.1.14",
+  "version": "1.1.15",
   "date": "2027-01-01",
-  "notes": "Sửa tự bấm Xác nhận mua gói 388 Viễn Chinh + đánh hết lượt Chống Lại Hung Nô",
+  "notes": "Nâng cấp bộ nhận diện hình dáng chữ X thông minh: tự tìm & tắt MỌI bảng thông báo sự kiện bất kể kiểu dáng dấu X (kể cả đèn lồng đỏ, X mới...)",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
