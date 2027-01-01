@@ -1,7 +1,7 @@
 {
-  "version": "1.1.12",
+  "version": "1.1.13",
   "date": "2027-01-01",
-  "notes": "Tự tắt bảng sự kiện (X trắng / Trận Chiến Xích Bích…) ngay trong lúc chờ vào game + tự thử lại nếu ADB connect chậm",
+  "notes": "Sửa nhận Miễn phí/QC ở 5 khung tròn Cánh Cửa Thời Không, Ai Cập xả sạch dưới 30K, menu Man Tộc & 3 linh thú chuẩn 720x1280",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
