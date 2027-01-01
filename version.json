@@ -1,7 +1,7 @@
 {
-  "version": "1.1.21",
+  "version": "1.1.22",
   "date": "2027-01-01",
-  "notes": "Sửa triệt để lỗi đăng nhập thoát sớm khi chuyển từ màn hình Đã đăng nhập sang khung Vision Invest",
+  "notes": "Kiểm thử & sửa toàn bộ trên LD0: chuẩn Ban Phúc (Thánh Quân + Rương + chấm đỏ) + Man Tộc qua Lãnh Thổ chọn chuẩn đội 3 linh thú + đủ 5/5 Cánh Cửa Thời Không (Bách Gia 3/3, Ai Cập 2/2 QC & xả mèo <30K) + đủ 4 mục Liên Minh + Viễn Chinh 388",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
