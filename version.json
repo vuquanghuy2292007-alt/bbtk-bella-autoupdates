@@ -1,7 +1,7 @@
 {
-  "version": "1.1.20",
+  "version": "1.1.21",
   "date": "2027-01-01",
-  "notes": "Mở Man Tộc Xâm Lược trực tiếp từ mục Lãnh Thổ ở góc dưới-phải màn hình chính",
+  "notes": "Sửa triệt để lỗi đăng nhập thoát sớm khi chuyển từ màn hình Đã đăng nhập sang khung Vision Invest",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
