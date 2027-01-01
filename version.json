@@ -1,7 +1,7 @@
 {
-  "version": "1.1.16",
+  "version": "1.1.17",
   "date": "2027-01-01",
-  "notes": "Tổng kiểm tra & nâng cấp toàn diện Daily: quét ảnh thông minh đa tỉ lệ (Cửa Thời Không, Viễn Chinh, Liên Minh chuẩn 720x1280), tự kết nối lại ADB khi mất nhịp, xác nhận mở đúng bảng Miễn phí & Gói Quà 388",
+  "notes": "Tăng tốc OCR gấp 4-5 lần (cache kết quả đọc ảnh) để Man Tộc & Daily không bị đứng chậm + tự lưu ảnh debug nếu thiếu mục trong menu nhanh",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
