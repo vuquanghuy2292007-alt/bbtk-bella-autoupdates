@@ -1,7 +1,7 @@
 {
-  "version": "1.1.23",
+  "version": "1.1.24",
   "date": "2027-01-01",
-  "notes": "Thêm mục 5. Chợ (Vận Hành Chợ) vào Daily: tự Bổ sung nhanh, quét tìm dấu '!' trên đầu nhân vật nhận xu & bấm Hũ vàng nhận tiền xu Lợi ích Chợ",
+  "notes": "Hoàn thiện trọn bộ 7 mục Daily: thêm 6. Khe Nứt Thời Gian (Càn quét + bật Tự động khiêu chiến) & 7. Con Đường Tơ Lụa (Tổng Nha Thông Thương: nhận xu + Thông Thương Miễn Phí) + chống Ban Phúc chen ngang khi mở Lãnh Thổ",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
