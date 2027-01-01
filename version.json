@@ -1,7 +1,7 @@
 {
-  "version": "1.1.10",
-  "date": "2026-12-31",
-  "notes": "Tự phát hiện màn hình chính bị che tối bởi bất kỳ bảng sự kiện mới nào và tự tắt sạch 100%",
+  "version": "1.1.11",
+  "date": "2027-01-01",
+  "notes": "Tăng thời gian chờ mở khung Vision Invest lên 60s và tự thử lại nếu bảng xác thực xuất hiện",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
