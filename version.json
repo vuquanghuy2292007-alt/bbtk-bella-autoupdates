@@ -1,7 +1,7 @@
 {
-  "version": "1.1.15",
+  "version": "1.1.16",
   "date": "2027-01-01",
-  "notes": "Nâng cấp bộ nhận diện hình dáng chữ X thông minh: tự tìm & tắt MỌI bảng thông báo sự kiện bất kể kiểu dáng dấu X (kể cả đèn lồng đỏ, X mới...)",
+  "notes": "Tổng kiểm tra & nâng cấp toàn diện Daily: quét ảnh thông minh đa tỉ lệ (Cửa Thời Không, Viễn Chinh, Liên Minh chuẩn 720x1280), tự kết nối lại ADB khi mất nhịp, xác nhận mở đúng bảng Miễn phí & Gói Quà 388",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
