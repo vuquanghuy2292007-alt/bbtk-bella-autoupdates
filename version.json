@@ -1,7 +1,7 @@
 {
-  "version": "1.1.17",
+  "version": "1.1.18",
   "date": "2027-01-01",
-  "notes": "Tăng tốc OCR gấp 4-5 lần (cache kết quả đọc ảnh) để Man Tộc & Daily không bị đứng chậm + tự lưu ảnh debug nếu thiếu mục trong menu nhanh",
+  "notes": "Sửa lỗi cache OCR giữ nhầm kết quả ảnh cũ khi màn hình đổi sang trang đăng nhập",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
