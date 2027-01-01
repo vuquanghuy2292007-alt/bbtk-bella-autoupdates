@@ -1,7 +1,7 @@
 {
-  "version": "1.1.11",
+  "version": "1.1.12",
   "date": "2027-01-01",
-  "notes": "Tăng thời gian chờ mở khung Vision Invest lên 60s và tự thử lại nếu bảng xác thực xuất hiện",
+  "notes": "Tự tắt bảng sự kiện (X trắng / Trận Chiến Xích Bích…) ngay trong lúc chờ vào game + tự thử lại nếu ADB connect chậm",
   "repo": "vuquanghuy2292007-alt/bbtk-bella-autoupdates",
   "branch": "main"
 }
